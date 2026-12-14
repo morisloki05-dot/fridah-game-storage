@@ -6,15 +6,15 @@
     {
       "slug": "fta-fridah-theft-auto",
       "title": "FTA: Fridah Theft Auto",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "status": "released",
       "description": "An original open-world driving and crime sandbox in the browser. Steal cars, outrun a five-star police response and run five missions across a procedurally generated coastal city.",
       "repo": "morisloki05-dot/FTA-Fridah-Theft-Auto",
       "play": "https://morisloki05-dot.github.io/FTA-Fridah-Theft-Auto/",
-      "release": "https://github.com/morisloki05-dot/FTA-Fridah-Theft-Auto/releases/tag/v1.1.0",
+      "release": "https://github.com/morisloki05-dot/FTA-Fridah-Theft-Auto/releases/tag/v1.2.0",
       "downloads": {
-        "standalone_html": "https://github.com/morisloki05-dot/FTA-Fridah-Theft-Auto/releases/download/v1.1.0/FTA-Fridah-Theft-Auto-v1.1.0.html",
-        "source_zip": "https://github.com/morisloki05-dot/FTA-Fridah-Theft-Auto/releases/download/v1.1.0/FTA-Fridah-Theft-Auto-v1.1.0.zip"
+        "standalone_html": "https://github.com/morisloki05-dot/FTA-Fridah-Theft-Auto/releases/download/v1.2.0/FTA-Fridah-Theft-Auto-v1.2.0.html",
+        "source_zip": "https://github.com/morisloki05-dot/FTA-Fridah-Theft-Auto/releases/download/v1.2.0/FTA-Fridah-Theft-Auto-v1.2.0.zip"
       },
       "platforms": [
         "web",
@@ -31,7 +31,7 @@
         "3d",
         "threejs"
       ],
-      "size_mb": 0.6,
+      "size_mb": 0.62,
       "added": "2026-12-14"
     },
     {
