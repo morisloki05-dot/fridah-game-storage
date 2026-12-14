@@ -8,9 +8,9 @@ This repository is the **catalog**: one `games.json` file describing what exists
 
 <!-- CATALOG:START -->
 | Game | Version | Size | Play | Download |
-| --- | --- | --- | --- | --- |
-| **FTA: Fridah Theft Auto**<br><sub>An original open-world driving and crime sandbox in the browser. Steal cars, outrun a five-star police response and run five missions across a procedurally generated coastal city.</sub> | 1.0.0 | 0.6 MB | [Play](https://morisloki05-dot.github.io/FTA-Fridah-Theft-Auto/) | [HTML build](https://github.com/morisloki05-dot/FTA-Fridah-Theft-Auto/releases/download/v1.0.0/FTA-Fridah-Theft-Auto-v1.0.0.html) · [source](https://github.com/morisloki05-dot/FTA-Fridah-Theft-Auto) |
-<!-- CATALOG:END -->
+|---|---:|---:|---|---|
+| **FTA: Fridah Theft Auto**<br><sub>Original browser open-world driving sandbox with 14 vehicle classes.</sub> | 1.1.0 | 0.6 MB | [Play](https://morisloki05-dot.github.io/FTA-Fridah-Theft-Auto/) | [HTML build](https://github.com/morisloki05-dot/FTA-Fridah-Theft-Auto/releases/download/v1.1.0/FTA-Fridah-Theft-Auto-v1.1.0.html) · [source](https://github.com/morisloki05-dot/FTA-Fridah-Theft-Auto) |
+| **FTA: Fridah Theft Auto — PSP**<br><sub>Original PPSSPP homebrew build with ISO and EBOOT.</sub> | 1.0.0 | 1.8 MB | — | [ISO](https://github.com/morisloki05-dot/FTA-Fridah-Theft-Auto-PSP/releases/download/v1.0.0/FTA-Fridah-Theft-Auto-PSP.iso) · [EBOOT](https://github.com/morisloki05-dot/FTA-Fridah-Theft-Auto-PSP/releases/download/v1.0.0/EBOOT.PBP) · [source](https://github.com/morisloki05-dot/FTA-Fridah-Theft-Auto-PSP) |
 
 ## How it is organised
 
